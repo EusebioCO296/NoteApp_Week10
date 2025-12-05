@@ -1,0 +1,35 @@
+/* FUENTE Y COLOR BASE*/
+body {
+  font-family: "Poppins", sans-serif;
+  background: #99b0f0;
+  color: #333;
+  text-align: center;
+  margin: 0;
+}
+
+/* TITULO */
+.titulo{
+  color: #ff5c8a;
+  margin: 10px 0;
+}
+
+.titulo span{
+  display: block;
+  color: #ffffff;
+  font-size: .9rem;
+}
+
+/* NAVEGACION HORIZONTAL */
+.main-nav {
+  background: #d9b445;
+  padding: 10px 0;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+}
